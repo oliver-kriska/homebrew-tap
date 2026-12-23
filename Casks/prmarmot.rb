@@ -12,8 +12,8 @@
 # that fail Gatekeeper are unsupported — an ad-hoc-signed archive will not install
 # cleanly for anyone.
 cask "prmarmot" do
-  version "0.30.0"                                    # <- FILL per release
-  sha256 "5f5771e6333b8f9954619455d7dc18daaab2050a2ea460f2807877e7ec3cf914"    # <- FILL per release
+  version "0.31.0"                                    # <- FILL per release
+  sha256 "7a480309ce355b4fadf5cf4592fa11ba4e98af695220d04fa626183e05a25adc"    # <- FILL per release
 
   url "https://github.com/oliver-kriska/prmarmot/releases/download/v#{version}/prmarmot-v#{version}-macos-arm64.tar.gz"
   name "PR Marmot"
